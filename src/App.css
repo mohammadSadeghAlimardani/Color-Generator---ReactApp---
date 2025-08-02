@@ -1,0 +1,56 @@
+.app {
+    background-color: var(--White-To-Aqua-2);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    padding-bottom: 4rem;
+}
+
+header {
+    padding: 4rem 0;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+@media screen and (max-width: 567px) {
+    header {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
+header h2 {
+    text-transform: capitalize;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+form input {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+form input[type="color"] {
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+    border: 0;
+}
+form input[type="text"] {
+    background-color: white;
+    padding: 0.5rem 1rem;
+    border: 0;
+}
+form input[type="text"]:focus {
+    outline: none;
+}
+form button {
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+}
+
+.color-boxes {
+    gap: 0;
+}
+.box {
+    padding: 1rem 2rem;
+    height: 8rem;
+}
